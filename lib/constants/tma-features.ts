@@ -2,7 +2,7 @@ import {
   LayoutGrid, Layers, Medal, BarChart3,
   CircleDollarSign, CalendarDays, Calculator, Maximize2,
   Image, Play, FileText, CheckCircle2,
-  MessageCircle, Bell, CheckSquare, BookOpen,
+  MessageCircle, Bell, CheckSquare, BookOpen, Shield,
   ClipboardList,
 } from 'lucide-react';
 import type { ComponentType } from 'react';
@@ -42,6 +42,15 @@ const ALL_FEATURES: TmaFeature[] = [
     description: 'Визуальная карта от выбора участка до заезда. Каждый этап — отдельный уровень',
     icon: Layers,
     route: '/tma/stages',
+    category: 'progress',
+    ready: true,
+  },
+  {
+    id: 'kompaniya',
+    title: 'Проверка надёжности',
+    description: 'Видео, награды, судебная проверка и рейтинги компании',
+    icon: Shield,
+    route: '/tma/kompaniya',
     category: 'progress',
     ready: true,
   },
