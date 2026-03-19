@@ -790,7 +790,6 @@ function EducationMockup() {
    MOCKUP MAP
    ══════════════════════════════════════════════ */
 const MOCKUPS: Record<string, () => JSX.Element> = {
-  tasks: TasksMockup,
   budget: BudgetMockup,
   payments: PaymentsMockup,
   calculator: CalculatorMockup,
